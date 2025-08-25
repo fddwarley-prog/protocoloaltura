@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Protocolo Altura</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom styles */
+    .bg-gold {
+      background-color: #FFD700; /* Dourado */
+    }
+    .bg-black {
+      background-color: #000000; /* Preto */
+    }
+    .text-gold {
+      color: #FFD700; /* Dourado */
+    }
+    .text-white {
+      color: #FFFFFF; /* Branco */
+    }
+    .card {
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .accordion {
+      transition: max-height 0.3s ease;
+    }
+  </style>
+</head>
+<body class="bg-black text-white font-sans">
+
+  <!-- Header -->
+  <header class="fixed w-full bg-black bg-opacity-80 p-4 shadow-lg z-10">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-gold">Protocolo Altura</h1>
+      <nav>
+        <ul class="flex space-x-6">
+          <li><a href="#hero" class="hover:text-gold">Início</a></li>
+          <li><a href="#sobre" class="hover:text-gold">Sobre o Método</a></li>
+          <li><a href="#como-funciona" class="hover:text-gold">Como Funciona</a></li>
+          <li><a href="#beneficios" class="hover:text-gold">Benefícios</a></li>
+          <li><a href="#depoimentos" class="hover:text-gold">Depoimentos</a></li>
+          <li><a href="#comparativo" class="hover:text-gold">Comparativo</a></li>
+          <li><a href="#blog" class="hover:text-gold">Blog</a></li>
+          <li><a href="#faq" class="hover:text-gold">FAQ</a></li>
+          <li><a href="#compra" class="hover:text-gold">Comprar</a></li>
+        </ul>
+      </nav>
+      <a href="#compra" class="bg-gold text-black px-4 py-2 rounded-full hover:bg-yellow-400 transition">Quero Crescer Agora</a>
+    </div>
+    <div class="bg-red-600 text-white text-center p-2">Oferta limitada – Comece hoje mesmo!</div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="h-screen flex flex-col justify-center items-center text-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjUyOXwwfDF8c2VhcmNofDF8fGhlYWx0aHxlbnwwfHx8fDE2MjY0NzY0MjM&ixlib=rb-1.2.1&q=80&w=1080');">
+    <h2 class="text-5xl font-bold text-gold">Descubra o Método Natural para Ganhar Altura e Transformar Sua Confiança</h2>
+    <p class="mt-4 text-xl max-w-2xl">Mesmo após a adolescência, você pode melhorar sua altura, postura e autoestima com exercícios simples e comprovados.</p>
+    <a href="#compra" class="mt-8 bg-gold text-black px-8 py-4 rounded-full shadow-lg hover:bg-yellow-400 transition">Acessar o Protocolo Agora</a>
+    <a href="#beneficios" class="mt-4 bg-black text-gold px-6 py-3 rounded-full hover:bg-gray-800 transition">Ver Benefícios</a>
+  </section>
+
+  <!-- Sobre o Método -->
+  <section id="sobre" class="py-16 text-center bg-neutral-900">
+    <h2 class="text-4xl font-bold text-gold mb-6">Sobre o Método</h2>
+    <p class="text-lg leading-relaxed text-gray-300 mb-6">
+      O Protocolo Altura combina exercícios de alongamento, técnicas de postura e hábitos diários que estimulam o crescimento. 
+      <strong>Seguro, natural e comprovado.</strong>
+    </p>
+    <p class="text-lg leading-relaxed text-gray-300 mb-6">
+      Mesmo adultos podem se beneficiar deste método, que é baseado em princípios científicos e práticas que têm mostrado resultados positivos.
+    </p>
+    <p class="text-lg leading-relaxed text-gray-300 mb-6">
+      Um exemplo é o caso de João, que, após anos se sentindo inseguro com sua altura, decidiu experimentar o Protocolo Altura. Com dedicação e seguindo as orientações, ele conseguiu aumentar sua altura em 5 cm em apenas 3 meses, recuperando sua confiança e autoestima.
+    </p>
+    <div class="flex justify-center space-x-8">
+      <div>
+        <img src="https://img.icons8.com/ios-filled/100/ffffff/stretching.png" alt="Exercícios de Alongamento" class="mb-2">
+        <p>Exercícios de Alongamento</p>
+      </div>
+      <div>
+        <img src="https://img.icons8.com/ios-filled/100/ffffff/posture.png" alt="Técnicas de Postura" class="mb-2">
+        <p>Técnicas de Postura</p>
+      </div>
+      <div>
+        <img src="https://img.icons8.com/ios-filled/100/ffffff/natural-food.png" alt="Hábitos Diários" class="mb-2">
+        <p>Hábitos Diários</p>
+      </div>
+    </div>
+    <a href="#faq" class="mt-8 bg-gold text-black px-6 py-3 rounded-full hover:bg-yellow-400 transition">Quero Aprender Agora</a>
+  </section>
+
+  <!-- Como Funciona -->
+  <section id="como-funciona" class="py-16 bg-black">
+    <h2 class="text-4xl font-bold text-gold text-center mb-12">Como Funciona</h2>
+    <div class="max-w-4xl mx-auto">
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-white">Passo 1: Avaliação Inicial</h3>
+        <p class="text-gray-300">Realizamos uma avaliação da sua postura e hábitos atuais.</p>
+      </div>
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-white">Passo 2: Exercícios Diários</h3>
+        <p class="text-gray-300">Você seguirá uma rotina de exercícios de alongamento e fortalecimento.</p>
+      </div>
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-white">Passo 3: Hábitos Saudáveis</h3>
+        <p class="text-gray-300">Incorporamos hábitos saudáveis que estimulam o crescimento.</p>
+      </div>
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-white">Passo 4: Monitoramento de Resultados</h3>
+        <p class="text-gray-300">Acompanhamos seu progresso e ajustamos o plano conforme necessário.</p>
+      </div>
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-white">Passo 5: Ajustes e Evolução Contínua</h3>
+        <p class="text-gray-300">Com base nos resultados, fazemos ajustes para garantir a eficácia do método.</p>
+      </div>
+    </div>
+    <a href="#compra" class="mt-8 bg-gold text-black px-10 py-5 rounded-full hover:bg-yellow-400 transition">Comece Agora e Veja a Diferença</a>
+  </section>
+
+  <!-- Benefícios Detalhados -->
+  <section id="beneficios" class="py-16 bg-neutral-900">
+    <h2 class="text-4xl font-bold text-gold text-center mb-12">Benefícios</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto px-6">
+      <div class="card p-6 bg-black rounded-2xl shadow-lg">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/growth.png" alt="Aumento de altura" class="icon mb-2">
+        <h3 class="text-xl font-semibold mb-2">Aumento de altura visível</h3>
+        <p>Resultados reais e duradouros que você pode ver.</p>
+        <p class="text-gray-400 italic">“Eu não acreditava até ver os resultados!”</p>
+      </div>
+      <div class="card p-6 bg-black rounded-2xl shadow-lg">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/posture.png" alt="Melhora na postura" class="icon mb-2">
+        <h3 class="text-xl font-semibold mb-2">Melhora na postura</h3>
+        <p>Postura correta para um visual mais confiante.</p>
+        <p class="text-gray-400 italic">“Minha postura melhorou muito!”</p>
+      </div>
+      <div class="card p-6 bg-black rounded-2xl shadow-lg">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/confidence.png" alt="Mais confiança" class="icon mb-2">
+        <h3 class="text-xl font-semibold mb-2">Mais confiança e autoestima</h3>
+        <p>Transforme sua imagem e sinta-se melhor.</p>
+        <p class="text-gray-400 italic">“Sinto-me mais confiante do que nunca!”</p>
+      </div>
+      <div class="card p-6 bg-black rounded-2xl shadow-lg">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/exercise.png" alt="Exercícios simples" class="icon mb-2">
+        <h3 class="text-xl font-semibold mb-2">Exercícios fáceis e acessíveis</h3>
+        <p>Fácil de seguir e adaptar à sua rotina.</p>
+        <p class="text-gray-400 italic">“Os exercícios são simples e eficazes!”</p>
+      </div>
+    </div>
+    <a href="#compra" class="mt-8 bg-gold text-black px-10 py-5 rounded-full hover:bg-yellow-400 transition">Quero Crescer Agora</a>
+  </section>
+
+  <!-- Depoimentos -->
+  <section id="depoimentos" class="py-16 bg-black">
+    <h2 class="text-4xl font-bold text-gold text-center mb-12">O que dizem nossos alunos</h2>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+      <div class="p-6 bg-neutral-900 rounded-2xl shadow-lg">
+        <img src="https://randomuser.me/api/portraits/men/1.jpg" alt="Rafael" class="rounded-full w-24 h-24 mx-auto mb-4">
+        <p>"Ganhei 4 cm em poucos meses. Nunca pensei que fosse possível!"</p>
+        <h4 class="mt-4 font-bold">– Rafael, 22 anos</h4>
+      </div>
+      <div class="p-6 bg-neutral-900 rounded-2xl shadow-lg">
+        <img src="https://randomuser.me/api/portraits/men/2.jpg" alt="Lucas" class="rounded-full w-24 h-24 mx-auto mb-4">
+        <p>"O método é simples, direto e realmente funciona."</p>
+        <h4 class="mt-4 font-bold">– Lucas, 25 anos</h4>
+      </div>
+      <div class="p-6 bg-neutral-900 rounded-2xl shadow-lg">
+        <img src="https://randomuser.me/api/portraits/men/3.jpg" alt="Matheus" class="rounded-full w-24 h-24 mx-auto mb-4">
+        <p>"Vale cada minuto, minha autoestima aumentou junto com minha altura."</p>
+        <h4 class="mt-4 font-bold">– Matheus, 19 anos</h4>
+      </div>
+      <div class="p-6 bg-neutral-900 rounded-2xl shadow-lg">
+        <img src="https://randomuser.me/api/portraits/women/1.jpg" alt="Ana" class="rounded-full w-24 h-24 mx-auto mb-4">
+        <p>"Senti uma grande diferença na minha confiança!"</p>
+        <h4 class="mt-4 font-bold">– Ana, 20 anos</h4>
+      </div>
+      <div class="p-6 bg-neutral-900 rounded-2xl shadow-lg">
+        <img src="https://randomuser.me/api/portraits/women/2.jpg" alt="Juliana" class="rounded-full w-24 h-24 mx-auto mb-4">
+        <p>"Os exercícios são fáceis e eu realmente vi resultados."</p>
+        <h4 class="mt-4 font-bold">– Juliana, 23 anos</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparativo / Prova Social -->
+  <section id="comparativo" class="py-16 bg-neutral-900">
+    <h2 class="text-4xl font-bold text-gold text-center mb-12">Comparativo de Métodos</h2>
+    <div class="overflow-x-auto">
+      <table class="min-w-full bg-black text-white">
+        <thead>
+          <tr>
+            <th class="py-2">Método</th>
+            <th class="py-2">Facilidade</th>
+            <th class="py-2">Segurança</th>
+            <th class="py-2">Resultados Rápidos</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="py-2">Métodos Tradicionais</td>
+            <td class="py-2">Difícil</td>
+            <td class="py-2">Risco</td>
+            <td class="py-2">Lento</td>
+          </tr>
+          <tr>
+            <td class="py-2">Protocolo Altura</td>
+            <td class="py-2">Fácil</td>
+            <td class="py-2">Seguro</td>
+            <td class="py-2">Rápido</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-4 text-center text-gray-300">Método escolhido por milhares de pessoas reais.</p>
+  </section>
+
+  <!-- Blog -->
+  <section id="blog" class="py-16 bg-black">
+    <h2 class="text-4xl font-bold text-gold text-center mb-12">Conteúdo Educativo</h2>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+      <div class="p-6 bg-neutral-900 rounded-2xl shadow-lg">
+        <h3 class="text-xl font-semibold mb-2">5 hábitos que ajudam no crescimento</h3>
+        <p>Descubra hábitos simples que podem fazer a diferença.</p>
+        <a href="#" class="text-gold hover:underline">Leia mais</a>
+      </div>
+      <div class="p-6 bg-neutral-900 rounded-2xl shadow-lg">
+        <h3 class="text-xl font-semibold mb-2">Como melhorar sua postura diariamente</h3>
+        <p>Dicas práticas para manter uma boa postura.</p>
+        <a href="#" class="text-gold hover:underline">Leia mais</a>
+      </div>
+      <div class="p-6 bg-neutral-900 rounded-2xl shadow-lg">
+        <h3 class="text-xl font-semibold mb-2">Exercícios simples para aumentar a altura em casa</h3>
+        <p>Exercícios que você pode fazer no conforto da sua casa.</p>
+        <a href="#" class="text-gold hover:underline">Leia mais</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Perguntas Frequentes (FAQ Detalhado) -->
+  <section id="faq" class="py-16 bg-neutral-900">
+    <h2 class="text-4xl font-bold text-gold text-center mb-12">Perguntas Frequentes</h2>
+    <div class="max-w-4xl mx-auto">
+      <div class="bg-black rounded-lg mb-4 p-4">
+        <h3 class="font-semibold">Funciona para adultos?</h3>
+        <p>Sim! Além de estimular alongamento natural, melhora postura e coluna.</p>
+      </div>
+      <div class="bg-black rounded-lg mb-4 p-4">
+        <h3 class="font-semibold">Quanto tempo para ver resultados?</h3>
+        <p>4 a 12 semanas, dependendo da rotina.</p>
+      </div>
+      <div class="bg-black rounded-lg mb-4 p-4">
+        <h3 class="font-semibold">É seguro?</h3>
+        <p>100% natural, sem riscos de lesões ou medicamentos.</p>
+      </div>
+      <div class="bg-black rounded-lg mb-4 p-4">
+        <h3 class="font-semibold">Preciso de equipamentos?</h3>
+        <p>Não, apenas espaço livre e dedicação.</p>
+      </div>
+      <div class="bg-black rounded-lg mb-4 p-4">
+        <h3 class="font-semibold">Resultados são dur
